@@ -31,7 +31,10 @@ namespace C__Basics_Session05
             #endregion
 
             #region Q5
-            //
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result. 
+            int genreNumber = 1;
+            book.genre = (genre)genreNumber;
+            Console.WriteLine(book.genre);
             #endregion
 
 

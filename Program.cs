@@ -13,7 +13,10 @@ namespace C__Basics_Session05
             #endregion
 
             #region Q2
-            //
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
+            ////Console.WriteLine(book.copiesInStock);
+            //it will compile because its internal accsess modifier so it available at all the project not only book class
+
             #endregion
 
 

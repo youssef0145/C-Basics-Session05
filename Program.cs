@@ -32,9 +32,15 @@ namespace C__Basics_Session05
 
             #region Q5
             //Given int genreNumber = 1;, cast it into a Genre value and print the result. 
-            int genreNumber = 1;
-            book.genre = (genre)genreNumber;
-            Console.WriteLine(book.genre);
+            ////int genreNumber = 1;
+            ////book.genre = (genre)genreNumber;
+            ////Console.WriteLine(book.genre);
+            #endregion
+
+            #region Q6
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+            ////genre genre = genre.Fiction;
+            ////Console.WriteLine(genre.ToString());
             #endregion
 
 

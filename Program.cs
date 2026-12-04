@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Drawing;
 
 namespace C__Basics_Session05
 {
@@ -31,16 +32,32 @@ namespace C__Basics_Session05
             #endregion
 
             #region Q5
+            //Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction,
+            //and Genre.Science by casting each to int.
+            ////Console.WriteLine((int)genre.Fiction);
+            ////Console.WriteLine((int)genre.NonFiction);
+            ////Console.WriteLine((int)genre.Science);
+
+            #endregion
+
+            #region Q6
             //Given int genreNumber = 1;, cast it into a Genre value and print the result. 
             ////int genreNumber = 1;
             ////book.genre = (genre)genreNumber;
             ////Console.WriteLine(book.genre);
             #endregion
 
-            #region Q6
+            #region Q7
             //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
             ////genre genre = genre.Fiction;
             ////Console.WriteLine(genre.ToString());
+            #endregion
+
+            #region Q8
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result
+            string genreText = "Science";
+            genre genre = Enum.Parse<genre>(genreText);
+            Console.WriteLine(genreText);
             #endregion
 
 

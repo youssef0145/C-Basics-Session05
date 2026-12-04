@@ -20,8 +20,18 @@ namespace C__Basics_Session05
 
             #region Q3
             //Add a public string Title; field to Book. Set it and print it from Main. 
-            book.Title = "sss";
-            Console.WriteLine(book.Title);
+            ////book.Title = "sss";
+            ////Console.WriteLine(book.Title);
+            #endregion
+
+            #region Q4
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it. 
+            ////book.genre = genre.Fiction;
+            ////Console.WriteLine(book.genre);
+            #endregion
+
+            #region Q5
+            //
             #endregion
 
 
